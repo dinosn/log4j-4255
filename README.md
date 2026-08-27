@@ -1,8 +1,9 @@
 # log4j2 #4255 — `FilteredObjectInputStream` allowlist bypass via `java.rmi.MarshalledObject`
 
-A self-contained, containerised lab that reproduces **Apache log4j2 issue
-[#4255](https://github.com/apache/logging-log4j2/issues/4255)** end-to-end against the
-**official Log4j 2.26.1** artifacts on **JDK 17**, with positive controls, a hardened
+A self-contained, containerised lab that reproduces the behavior described in **Apache log4j2 issue
+[#4255](https://github.com/apache/logging-log4j2/issues/4255#issuecomment-5434666570)** end-to-end against an
+application [incorrectly](https://logging.apache.org/security.html) [using](https://logging.apache.org/security/faq.html#deserialization)
+**Log4j 2.26.1** on **JDK 17**, with positive controls, a hardened
 oracle, and a validated mitigation.
 
 > ### ⚠️ Responsible use
